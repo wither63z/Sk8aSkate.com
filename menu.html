@@ -3,10 +3,18 @@
 
 <head>
     <meta charset="utf-8">
-    <title>Catálogo | SK8ASKATE - Skates & Fingerskates para trves 🤘</title>
+    <title>Catálogo | SK8ASKATE</title>
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <meta content="Venta de Skates y Fingerskates" name="keywords">
-    <meta content="Catálogo y precios de skates, fingerskates y accesorios" name="description">
+    <meta content="Skates completos, fingerskates y accesorios con precios. Pide por WhatsApp." name="description">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="SK8ASKATE">
+    <meta property="og:title" content="Catálogo | SK8ASKATE">
+    <meta property="og:description" content="Skates completos, fingerskates y accesorios con precios. Pide por WhatsApp.">
+    <meta property="og:url" content="https://sk8askate.com/menu.html">
+    <meta property="og:image" content="https://sk8askate.com/img/carousel-1.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#0e0e0e">
 
     <!-- Favicon -->
     <link href="img/SK8ASKATE_Ico.png" rel="icon">
@@ -16,7 +24,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;400&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet"> 
 
     <!-- Font Awesome -->
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
 
 
     <!-- Customized Bootstrap Stylesheet -->
@@ -31,7 +39,7 @@
         .navbar {
             background-color: #0f0f0f !important;
         }
-        .navbar-brand h1 {
+        .navbar-brand h1, .navbar-brand .h1 {
             color: #27ae60 !important;
         }
         .nav-link {
@@ -40,8 +48,8 @@
         .nav-link:hover {
             color: #27ae60 !important;
         }
-        .carousel-caption h1, 
-        .carousel-caption h2 {
+        .carousel-caption h1, .carousel-caption .h1,
+        .carousel-caption h2, .carousel-caption .h2 {
             text-shadow: 2px 2px 8px #000;
         }
         .text-primary {
@@ -58,7 +66,7 @@
         .footer {
             background-color: #111 !important;
         }
-        .section-title h1 {
+        .section-title h1, .section-title h2 {
             color: #27ae60;
         }
     </style>
@@ -67,11 +75,12 @@
 </head>
 
 <body>
+    <a class="sr-only sr-only-focusable saltar" href="#contenido">Saltar al contenido</a>
     <!-- Navbar Start -->
     <div class="container-fluid p-0 nav-bar">
         <nav class="navbar navbar-expand-lg navbar-dark py-3">
             <a href="index.html" class="navbar-brand px-lg-4 m-0">
-                <h1 class="m-0 display-4">SK8ASKATE</h1>
+                <span class="h1 m-0 display-4 d-block">SK8ASKATE</span>
             </a>
             <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Abrir o cerrar el menú">
                 <span class="navbar-toggler-icon"></span>
@@ -88,6 +97,8 @@
         </nav>
     </div>
     <!-- Navbar End -->
+
+    <main id="contenido">
 
 
     <!-- Page Header Start -->
@@ -109,15 +120,15 @@
     <div class="container">
         <!-- Título -->
         <div class="section-title" style="text-align: center; margin-bottom: 40px;">
-            <h4 style="color: #7CFF7C; letter-spacing: 5px; text-transform: uppercase; font-family: monospace;">Catálogo & Precios</h4>
-            <h1 style="font-size: 52px; font-weight: bold; color: #20bf1b; font-family: 'Bebas Neue', sans-serif; text-shadow: 0px 0px 15px #20bf1b;">Skates & Finger Skates</h1>
+            <p class="h4" style="color: #7CFF7C; letter-spacing: 5px; text-transform: uppercase; font-family: monospace;">Catálogo & Precios</p>
+            <h2 class="h1" style="font-size: 52px; font-weight: bold; color: #20bf1b; font-family: 'Bebas Neue', sans-serif; text-shadow: 0px 0px 15px #20bf1b;">Skates & Finger Skates</h2>
             <p style="color: #ccc; font-size:14px;">Tablas, accesorios y estilo en un solo lugar</p>
         </div>
 
         <div class="row">
             <!-- SKATES COMPLETOS -->
             <div class="col-lg-6">
-                <h2 class="mb-5" style="color:#39FF14; font-weight:bold; font-family:'Bebas Neue', sans-serif;">🛹 Skates Completos</h2>
+                <h3 class="h2 mb-5" style="color:#39FF14; font-weight:bold; font-family:'Bebas Neue', sans-serif;">🛹 Skates Completos</h3>
 
                 <div style="display: flex; align-items: center; margin-bottom: 30px; background:#111; border:2px solid #39FF14; border-radius:15px; padding:15px; box-shadow:0 0 10px #39FF14;">
                     <div style="flex: 0 0 90px; margin-right: 20px; text-align:center;">
@@ -127,6 +138,7 @@
                     <div>
                         <h4 style="margin: 0; color: #7CFF7C; font-family:'Bebas Neue', sans-serif;">Skate Básico</h4>
                         <p style="margin: 0; font-size: 14px; color: #bbb;">Tabla completa, ideal para principiantes</p>
+                        <a class="btn-pedir" href="https://w.app/cdvdwt" target="_blank" rel="noopener noreferrer" aria-label="Pedir Skate Básico por WhatsApp">Pedir por WhatsApp</a>
                     </div>
                 </div>
 
@@ -138,13 +150,14 @@
                     <div>
                         <h4 style="margin: 0; color: #7CFF7C; font-family:'Bebas Neue', sans-serif;">Skate Pro</h4>
                         <p style="margin: 0; font-size: 14px; color: #bbb;">Tabla profesional con trucks y ruedas premium</p>
+                        <a class="btn-pedir" href="https://w.app/cdvdwt" target="_blank" rel="noopener noreferrer" aria-label="Pedir Skate Pro por WhatsApp">Pedir por WhatsApp</a>
                     </div>
                 </div>
             </div>
 
             <!-- FINGER SKATES -->
             <div class="col-lg-6">
-                <h2 class="mb-5" style="color:#39FF14; font-weight:bold; font-family:'Bebas Neue', sans-serif;">🖐️ Finger Skates</h2>
+                <h3 class="h2 mb-5" style="color:#39FF14; font-weight:bold; font-family:'Bebas Neue', sans-serif;">🖐️ Finger Skates</h3>
 
                 <div style="display: flex; align-items: center; margin-bottom: 30px; background:#111; border:2px solid #39FF14; border-radius:15px; padding:15px; box-shadow:0 0 10px #39FF14;">
                     <div style="flex: 0 0 90px; margin-right: 20px; text-align:center;">
@@ -154,6 +167,7 @@
                     <div>
                         <h4 style="margin: 0; color: #7CFF7C; font-family:'Bebas Neue', sans-serif;">Finger Skate Clásico</h4>
                         <p style="margin: 0; font-size: 14px; color: #bbb;">Mini skate de colección, varios colores</p>
+                        <a class="btn-pedir" href="https://w.app/cdvdwt" target="_blank" rel="noopener noreferrer" aria-label="Pedir Finger Skate Clásico por WhatsApp">Pedir por WhatsApp</a>
                     </div>
                 </div>
 
@@ -165,13 +179,14 @@
                     <div>
                         <h4 style="margin: 0; color: #7CFF7C; font-family:'Bebas Neue', sans-serif;">Finger Skate Pro</h4>
                         <p style="margin: 0; font-size: 14px; color: #bbb;">Incluye trucks metálicos y ruedas intercambiables</p>
+                        <a class="btn-pedir" href="https://w.app/cdvdwt" target="_blank" rel="noopener noreferrer" aria-label="Pedir Finger Skate Pro por WhatsApp">Pedir por WhatsApp</a>
                     </div>
                 </div>
             </div>
 
             <!-- ACCESORIOS -->
             <div class="col-lg-6">
-                <h2 class="mb-5" style="color:#39FF14; font-weight:bold; font-family:'Bebas Neue', sans-serif;">🎨 Accesorios & Personalización</h2>
+                <h3 class="h2 mb-5" style="color:#39FF14; font-weight:bold; font-family:'Bebas Neue', sans-serif;">🎨 Accesorios & Personalización</h3>
 
                 <div style="display: flex; align-items: center; margin-bottom: 30px; background:#111; border:2px solid #39FF14; border-radius:15px; padding:15px; box-shadow:0 0 10px #39FF14;">
                     <div style="flex: 0 0 90px; margin-right: 20px; text-align:center;">
@@ -181,6 +196,7 @@
                     <div>
                         <h4 style="margin: 0; color: #7CFF7C; font-family:'Bebas Neue', sans-serif;">Set de Ruedas</h4>
                         <p style="margin: 0; font-size: 14px; color: #bbb;">Juego de 4 ruedas con baleros incluidos</p>
+                        <a class="btn-pedir" href="https://w.app/cdvdwt" target="_blank" rel="noopener noreferrer" aria-label="Pedir Set de Ruedas por WhatsApp">Pedir por WhatsApp</a>
                     </div>
                 </div>
 
@@ -192,6 +208,7 @@
                     <div>
                         <h4 style="margin: 0; color: #7CFF7C; font-family:'Bebas Neue', sans-serif;">Grip Tape Personalizado</h4>
                         <p style="margin: 0; font-size: 14px; color: #bbb;">Diseños únicos para tu tabla</p>
+                        <a class="btn-pedir" href="https://w.app/cdvdwt" target="_blank" rel="noopener noreferrer" aria-label="Pedir Grip Tape Personalizado por WhatsApp">Pedir por WhatsApp</a>
                     </div>
                 </div>
             </div>
@@ -202,28 +219,29 @@
 
 
     <!-- Font Awesome 6 -->
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
     
+    </main>
+
     <!-- Footer Start -->
-    <div class="container-fluid footer text-white mt-5 pt-5 px-0 position-relative overlay-top">
+    <footer class="container-fluid footer text-white mt-5 pt-5 px-0 position-relative overlay-top">
         <div class="row mx-0 pt-5 px-sm-3 px-lg-5 mt-4">
             <div class="col-lg-3 col-md-6 mb-5">
-                <h4 class="text-white text-uppercase mb-4">Contáctanos</h4>
+                <h2 class="h4 text-white text-uppercase mb-4">Contáctanos</h2>
                 <p><i class="fab fa-instagram"></i> sk8askate en Instagram</p>
                 <p><i class="fa fa-phone-alt mr-2"></i>+593 99 924 8718</p>
                 <p><i class="fa fa-envelope mr-2"></i>sk8askate@gmail.com</p>
             </div>
             <div class="col-lg-3 col-md-6 mb-5">
-                <h4 class="text-white text-uppercase mb-4">Síguenos</h4>
+                <h2 class="h4 text-white text-uppercase mb-4">Síguenos</h2>
                     <div class="d-flex justify-content-start">
-                        <a class="btn btn-lg btn-outline-light btn-lg-square mr-2" href="https://x.com/Sk8aSkate"><i class="fab fa-twitter"></i></a>
-                        <a class="btn btn-lg btn-outline-light btn-lg-square mr-2" href="https://www.instagram.com/sk8a_skate"><i class="fab fa-instagram"></i></a>
-                        <a class="btn btn-lg btn-outline-light btn-lg-square mr-2" href="https://w.app/cdvdwt"><i class="fab fa-whatsapp"></i></a>
-                        <a class="btn btn-lg btn-outline-light btn-lg-square mr-2" href="https://www.tiktok.com/@sk8a_skate"><i class="fab fa-tiktok"></i></a>
+                        <a class="btn btn-lg btn-outline-light btn-lg-square mr-2" href="https://x.com/Sk8aSkate" aria-label="SK8ASKATE en X" target="_blank" rel="noopener noreferrer"><i class="fab fa-x-twitter" aria-hidden="true"></i></a>
+                        <a class="btn btn-lg btn-outline-light btn-lg-square mr-2" href="https://www.instagram.com/sk8a_skate" aria-label="SK8ASKATE en Instagram" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                        <a class="btn btn-lg btn-outline-light btn-lg-square mr-2" href="https://w.app/cdvdwt" aria-label="SK8ASKATE en WhatsApp" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+                        <a class="btn btn-lg btn-outline-light btn-lg-square mr-2" href="https://www.tiktok.com/@sk8a_skate" aria-label="SK8ASKATE en TikTok" target="_blank" rel="noopener noreferrer"><i class="fab fa-tiktok" aria-hidden="true"></i></a>
                     </div>
             </div>
             <div class="col-lg-3 col-md-6 mb-5">
-                <h4 class="text-white text-uppercase mb-4">Horario</h4>
+                <h2 class="h4 text-white text-uppercase mb-4">Horario</h2>
                 <p>Lunes a Sábado</p>
                 <p>Atención online 24/7</p>
             </div>
@@ -232,7 +250,7 @@
             <p class="mb-2">Copyright Ⓦ <a class="font-weight-bold" href="https://www.instagram.com/sk8a_skate">SK8ASKATE</a>. Todos los derechos reservados para trves 🤘.</p>
             <p class="m-0">Diseño base: <a class="font-weight-bold" href="https://htmlcodex.com">HTML Codex</a> (plantilla KOPPEE, CC BY 4.0) · Personalizado por NWS (Nexus Weave Studio)</p>
         </div>
-    </div>
+    </footer>
     <!-- Footer End -->
 
     <!-- Back to Top -->
@@ -240,8 +258,8 @@
 
 
     <!-- JavaScript Libraries -->
-    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/jquery/jquery-3.4.1.min.js"></script>
+    <script src="lib/bootstrap/bootstrap-4.4.1.bundle.min.js"></script>
     <script src="lib/easing/easing.min.js"></script>
 
 

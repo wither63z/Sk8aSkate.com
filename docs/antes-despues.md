@@ -21,12 +21,19 @@ La licencia permite usarla y modificarla, pero exige conservar el enlace de cré
 | Navegación | Home, About, Service, Menu, Pages, Contact | Inicio, Sobre nosotros, Servicios, Catálogo |
 | Pie | Datos de ejemplo, "Designed by HTML Codex" | Instagram, X, WhatsApp, TikTok, horario; crédito a HTML Codex restaurado en esta rama |
 
-## Lo que aún queda de la plantilla
+## Lo que se terminó en diciembre de 2026
 
-- `contact.html` conserva el título y la barra de KOPPEE y enlaces a `reservation.html` y `testimonial.html`, que no existen. Ninguna página enlaza a `contact.html` desde el menú.
-- La cabecera de `menu.html` dice "Menu".
-- `mail/contact.php` no funciona en GitHub Pages (no ejecuta PHP).
-- `img/carousel-1.jpg` pesa 11 MB y `img/about.png` 5 MB: la portada tarda en cargar en datos móviles.
+- `contact.html` ya es una página de SK8ASKATE (antes seguía titulada KOPPEE) y el formulario PHP se cambió por WhatsApp y correo, porque GitHub Pages no ejecuta PHP.
+- Imágenes redimensionadas: la portada pasó de 17,3 MB a 1,2 MB en archivos propios.
+- Cada producto del catálogo tiene "Pedir por WhatsApp" con el mismo enlace del pie.
+- Accesibilidad: un `<h1>` por página, `<main>`, `<footer>`, enlace "Saltar al contenido", foco visible, nombres en los iconos sociales y contraste corregido. axe-core no marca ningún fallo en móvil ni en escritorio.
+- jQuery 3.4.1 y Bootstrap 4.4.1 se sirven desde `lib/` (licencia MIT incluida), sin depender de StackPath; Font Awesome se carga una sola vez (6.5).
+- Título, descripción y Open Graph propios en cada página para compartir por WhatsApp.
+
+## Pendiente
+
+- La segunda foto del carrusel mide 740×415 y se ve borrosa en pantallas grandes; hace falta una foto propia más grande.
+- La fuente "Bebas Neue" se pide en el catálogo pero no se carga, así que se ve la sans de respaldo.
 
 ## Antes de usarlo como muestra pública
 
