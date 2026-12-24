@@ -1,0 +1,22 @@
+/*
+ * SK8ASKATE: ajustes de la auditoría de diciembre de 2026.
+ * Solo corrige contraste y foco; no cambia la paleta verde + negro.
+ * Para deshacerlo basta con quitar <link href="css/mejoras.css"> de cada página.
+ */
+
+/* Los títulos sin color propio heredaban el café de la plantilla KOPPEE
+   (#33211D) sobre el fondo negro (#0e0e0e): 1.26:1. Con el blanco del
+   texto del sitio (#f5f5f5) suben a 17.7:1. Los títulos verdes
+   (.section-title h1, .text-primary) y los del catálogo mantienen su color. */
+h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4, .h5, .h6 {
+    color: #f5f5f5;
+}
+
+/* Foco visible al navegar con teclado, en el verde de la marca. */
+a:focus-visible,
+button:focus-visible,
+.btn:focus-visible {
+    outline: 3px solid #27ae60;
+    outline-offset: 2px;
+}
