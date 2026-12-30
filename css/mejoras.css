@@ -1,0 +1,65 @@
+/*
+ * SK8ASKATE: ajustes de la auditoría de diciembre de 2026.
+ * Solo corrige contraste y foco; no cambia la paleta verde + negro.
+ * Para deshacerlo basta con quitar <link href="css/mejoras.css"> de cada página.
+ */
+
+/* Los títulos sin color propio heredaban el café de la plantilla KOPPEE
+   (#33211D) sobre el fondo negro (#0e0e0e): 1.26:1. Con el blanco del
+   texto del sitio (#f5f5f5) suben a 17.7:1. Los títulos verdes
+   (.section-title h1, .text-primary) y los del catálogo mantienen su color. */
+h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4, .h5, .h6 {
+    color: #f5f5f5;
+}
+
+/* Foco visible al navegar con teclado, en el verde de la marca. */
+a:focus-visible,
+button:focus-visible,
+.btn:focus-visible {
+    outline: 3px solid #27ae60;
+    outline-offset: 2px;
+}
+
+/* Botón para pedir cada producto por el WhatsApp que ya usa el sitio.
+   Negro #0e0e0e sobre verde #39FF14: 14.2:1. Alto mínimo cómodo para el dedo. */
+.btn-pedir {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 14px;
+    min-height: 40px;
+    background: #39FF14;
+    color: #0e0e0e;
+    font-weight: 700;
+    font-size: 14px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+.btn-pedir:hover,
+.btn-pedir:focus {
+    background: #7CFF7C;
+    color: #0e0e0e;
+    text-decoration: none;
+}
+
+/* Enlace "Saltar al contenido": solo aparece al llegar con el teclado. */
+.saltar:focus {
+    position: fixed;
+    top: 8px;
+    left: 8px;
+    z-index: 2000;
+    padding: 10px 16px;
+    background: #27ae60;
+    color: #0e0e0e;
+    font-weight: 700;
+}
+
+/* La plantilla fija el grosor por etiqueta (h1, h2: 700; h3, h4: 500; h5, h6: 400).
+   Para ordenar los encabezados sin cambiar su aspecto, la clase .h1-.h6 conserva
+   el grosor de la etiqueta original. */
+.h1, .h2 { font-weight: 700 !important; }
+.h3, .h4 { font-weight: 500 !important; }
+.h5, .h6 { font-weight: 400 !important; }
+.font-weight-bold { font-weight: 700 !important; }
+.font-weight-medium { font-weight: 500 !important; }
+.font-weight-normal { font-weight: 400 !important; }
